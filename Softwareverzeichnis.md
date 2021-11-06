@@ -2,6 +2,7 @@
 * [Matomo](https://github.com/cbirkenbeul/docker-homelab/tree/master/analyse-und-reporting/matomo) ([Webseite 🔗](https://matomo.org) | [Video 📹](https://www.youtube.com/watch?v=dXPO5iWUTSg))
 
 ## Blogs und Webseiten
+* [Ghost](https://github.com/cbirkenbeul/docker-homelab/tree/master/blogs-und-webseiten/ghost) ([Webseite 🔗](https://ghost.org/))
 * [Wordpress](https://github.com/cbirkenbeul/docker-homelab/tree/master/blogs-und-webseiten/wordpress) ([Webseite 🔗](https://de.wordpress.org))
 
 ## Collaboration

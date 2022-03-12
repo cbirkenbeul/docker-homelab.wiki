@@ -37,6 +37,7 @@
 * [NTP Server](https://github.com/cbirkenbeul/docker-homelab/tree/master/netzwerktools/ntp-server) ([Webseite 🔗](https://github.com/cturra/docker-ntp))
 * [phpIPAM](https://github.com/cbirkenbeul/docker-homelab/tree/master/netzwerktools/phpipam) ([Webseite 🔗](https://phpipam.net) | [Video 📹](https://www.youtube.com/watch?v=oUAkkJJS_AY))
 * [Pi-hole](https://github.com/cbirkenbeul/docker-homelab/tree/master/netzwerktools/pi-hole) ([Webseite 🔗](https://pi-hole.net))
+* [UniFi Controller](https://github.com/cbirkenbeul/docker-homelab/tree/master/netzwerktools/unifi-controller)
 * [WireHole](https://github.com/cbirkenbeul/docker-homelab/tree/master/netzwerktools/wirehole) ([Webseite 🔗](https://github.com/IAmStoxe/wirehole))
 
 ## News und RSS
